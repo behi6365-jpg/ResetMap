@@ -1,0 +1,18 @@
+
+name: ResetMap
+version: '1.0'
+main: me.server.resetmap.ResetMap
+api-version: '1.21.11'
+author: HiRo
+description: Restore Minecraft worlds from backups
+
+commands:
+  resetmap:
+    description: Save or restore your Minecraft worlds
+    usage: /resetmap [save|help]
+    permission: resetmap.admin
+
+permissions:
+  resetmap.admin:
+    description: Allows saving and resetting worlds
+    default: op
