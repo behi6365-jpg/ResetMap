@@ -1,0 +1,18 @@
+
+# ResetMap Configuration
+
+worlds:
+  - world
+  - world_nether
+  - world_the_end
+
+backup-folder: backups
+
+# Require all players to leave before reset
+require-empty-worlds: true
+
+# Teleport players to spawn after reset
+teleport-after-reset: true
+
+# Keep a backup before every reset
+automatic-backup: true
